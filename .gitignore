@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+
+# Database (contains local student records)
+students.db
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
